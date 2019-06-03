@@ -1,3 +1,4 @@
+# NDDDSample
 NDDDSample is the project which demonstrates a practical implementation of the building block patterns described in the Eric Evans book 
 based on a real but simplified cargo domain (which is also used as example in Eric Evans’ book). 
 
@@ -7,9 +8,8 @@ NDDDSample consists of the following parts:
 	- Web interface allowing to book and track cargos.
 	- RegisterApp allowing to register handling events for cargos.
 
-============
-= Solutions =
-============
+# Solutions
+
 There are two solutions:
 1. Web Cargo Tracking Application - NDDDSample.sln
 2. Register desktop Application - RegisterApp.sln
@@ -19,18 +19,17 @@ projects.
 4. NDDDSample-full-with-setup.sln similar as from p.3 but with setup project.
 5. NDDDSample-Cloud-full.sln is cloud(Windws Azure) version of application
 
-============
-= Building =
-============
+# Building
+
 ASP.NET MVC 2.0 must be installed.
 In order to build the source, run the build.bat file. ()
 You'll find the built assemblies in subfolders of /build directory.
 
 Note: The cloud version can be built and run only from Visual Studio.
 	Windows Azure SDK needs to be installed. You can find it under tools\WindowsAzureSDK\
-===========
-= Running =
-===========
+
+## Running
+
 In order to run application first build the source. See the building section.
 
 - NDDDSample -
@@ -52,8 +51,6 @@ In order to run application first build the source. See the building section.
 			- build\NDDDSample.Interfaces.HandlingService.Host\NDDDSample.Interfaces.HandlingService.Host.exe
 		the application RegisterApp is started
 
+## More Details
 
-===========
-= More Details =
-===========
 The last version of the project and details can be found on project's home page: http://code.google.com/p/ndddsample/
